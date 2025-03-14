@@ -1,3 +1,19 @@
 Welcome to the SM64CoopDX Cheats wiki!
 
 Here I will explain everything you can do with the latest cheat table.
+
+### Pro tip
+If you are using "Increase value with:" or "Decrease value with:" with a hotkey...
+
+![image](https://github.com/user-attachments/assets/2b6e27ae-71b9-4aa9-a254-d00e7905ddca)
+
+Switch to any one of the options above
+
+Then click the checkbox...
+![image](https://github.com/user-attachments/assets/3a546f39-eec4-4a82-bc7a-8d9468196663)
+
+...And switch it back to what you had it before
+
+![image](https://github.com/user-attachments/assets/05dc9032-e1cc-4fec-af23-421ee797d42a)
+
+Now, instead of your hotkey increasing everytime the button is held, it will only do it when the button pressed!

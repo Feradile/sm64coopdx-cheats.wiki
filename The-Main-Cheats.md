@@ -61,7 +61,8 @@ Now let me be clear
 ![image](https://github.com/user-attachments/assets/dd7f9e7a-8f4f-4f50-8292-b458421f81bf)
 
 **IT IS IMPOSSIBLE TO KILL BOWSER AND INSTANTLY WIN LIKE WHAT WAS JUST SHOWCASED, WITHOUT CHEATING.**
-So Anyways...
+
+_So Anyways..._
 
 If you grab an object, then set your action to [000008AE : Crazy Box Bounce] then you can bounce that object around like it's a spring! (It will disappear when you land from the third bounce)
 

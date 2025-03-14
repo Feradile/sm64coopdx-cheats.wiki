@@ -76,7 +76,7 @@ You can also do the same thing but in reverse for Bowser using action [08000207 
 
 ![image](https://github.com/user-attachments/assets/620c1448-4071-469a-ba95-afa0e429f1b1)
 
-Now you can hold him AND move around with that giant shell of his weighing you down.
+Now you can hold him AND move around without that giant shell of his weighing you down.
 
 Set your action to [20810446 : Riding Shell Ground] to summon your invisible but trusty steed whenever you want.
 

@@ -129,4 +129,5 @@ Wanna know how to spam punches like I do, kid? Well you're in luck.
 I am a keyboard and mouse player so I set my punch button to left click, and I made a hotkey that freezes the action type value when Left click is held down, so now when I punch, it goes into rapid fire.
 
 And holding left click while doing the [000008AE : Crazy Box Bounce] Action lets me bounce again, but only if i'm doing the first or second bounce.
+
 ![image](https://github.com/user-attachments/assets/a4ed6845-fc41-4377-bf59-d62e80c89ffe)

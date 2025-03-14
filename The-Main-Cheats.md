@@ -89,14 +89,44 @@ Transport options for oxygen addicts are also available using action [108008A4 :
 
 ![image](https://github.com/user-attachments/assets/77552a3d-14d8-4550-bbaf-679c07ce3d9e)
 
+Want to lag a server by spawning a bunch of hats? TRY THIS!1!
+
+![image](https://github.com/user-attachments/assets/ee10a6a8-6e0e-4cbc-bec6-31cd196c5ee0)
+
+Freeze the transformation value to 9 - Normal (aka 17) if you don't, you will only spawn 1 hat. Now make a keybind that freezes and sets the current action to [010208B8 : Getting Blown], freezes and sets Action Phase to 1, and freezes and sets Action Timer to 19, like mine:
+
+(You should also make it where your "Set value to:" bind for Action restores the original value on release)
+
+![image](https://github.com/user-attachments/assets/4c30a51d-e36c-4338-958d-97052561591f)
+
+You fool. Look what you did, you ruined the server, now nobody will love you.
+![image](https://github.com/user-attachments/assets/954a2120-1bb5-4cfe-ad1b-913af8310fda)
+
+If you spawn hats while you're in the same level as someone, and they leave the level and come back, the hats will be gone for them, or if you spawn hats, and then they enter your level, it won't appear for them.
+
+Spawning hats sometimes causes people to lose their hat when they go through a loading zone, and I have no idea why.
+
+If that does happen, you can spawn hats for them to pick up and use.
+
+Are you spawning a bunch of hats but suddenly can't anymore? Congratulations! You just hit the object limit.
+
+Spawning hats also causes the logs to be spammed with text, which people can screenshot and report you with, so be careful.
+
+![image](https://github.com/user-attachments/assets/ca1fb34a-d843-4c42-ac2d-37dd9946bec4)
+
+
 ## Previous action
 Hooray! Now you can see what your last action was!
 It's not actually that cool I guess...
 
 ## Animation
 This can't be used to do whatever animation in the game you want, unfortunately.
-and it only works on Castle Grounds...
+and it only shows the current value if you're at Castle Grounds...
 
 ## Action Type
-Wanna know how to spam punches like I do, kid? Well you're in luck
-I am a keyboard and mouse player so I set my punch button to left click, and I made a hotkey
+Wanna know how to spam punches like I do, kid? Well you're in luck.
+
+I am a keyboard and mouse player so I set my punch button to left click, and I made a hotkey that freezes the action type value when Left click is held down, so now when I punch, it goes into rapid fire.
+
+And holding left click while doing the [000008AE : Crazy Box Bounce] Action lets me bounce again, but only if i'm doing the first or second bounce.
+![image](https://github.com/user-attachments/assets/a4ed6845-fc41-4377-bf59-d62e80c89ffe)

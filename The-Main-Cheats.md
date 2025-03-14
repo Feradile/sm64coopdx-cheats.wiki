@@ -52,7 +52,16 @@ NOW YOU CAN HOLD THAT BUTTON DOWN TO **DASH!** THAT MEANS MOVE **FAST!**
 
 Here's where you can do most of the cool things you want, for example...
 
-Setting your action to [00001909 : Jumbo Star Cutscene] while everybody is on the final bowser stage ALSO activates the action for everyone else
+Setting your action to [00001909 : Jumbo Star Cutscene] while everybody is on the final bowser stage ALSO activates the action for everyone else, which is how this clip was made:
+
+![Untitled video - Made with Clipchamp (5)](https://github.com/user-attachments/assets/918f15e3-55b7-4172-8379-fa3352dcaf80)
+
+Now let me be clear
+
+![image](https://github.com/user-attachments/assets/dd7f9e7a-8f4f-4f50-8292-b458421f81bf)
+
+**IT IS IMPOSSIBLE TO KILL BOWSER AND INSTANTLY WIN LIKE WHAT WAS JUST SHOWCASED, WITHOUT CHEATING.**
+So Anyways...
 
 If you grab an object, then set your action to [000008AE : Crazy Box Bounce] then you can bounce that object around like it's a spring! (It will disappear when you land from the third bounce)
 

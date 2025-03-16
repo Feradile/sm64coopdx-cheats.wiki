@@ -102,15 +102,15 @@ Freeze the transformation value to 9 - Normal (aka 17) if you don't, you will on
 You fool. Look what you did, you ruined the server, now nobody will love you.
 ![image](https://github.com/user-attachments/assets/954a2120-1bb5-4cfe-ad1b-913af8310fda)
 
-If you spawn hats while you're in the same level as someone, and they leave the level and come back, the hats will be gone for them, or if you spawn hats, and then they enter your level, it won't appear for them.
+* If you spawn hats while you're in the same level as someone, and they leave the level and come back, the hats will be gone for them, or if you spawn hats, and then they enter your level, it won't appear for them.
 
-Spawning hats sometimes causes people to lose their hat when they go through a loading zone, and I have no idea why.
+* Spawning hats sometimes causes people to lose their hat when they go through a loading zone, and I have no idea why.
 
-If that does happen, you can spawn hats for them to pick up and use.
+* If that does happen, you can spawn hats for them to pick up and use.
 
-Are you spawning a bunch of hats but suddenly can't anymore? Congratulations! You just hit the object limit.
+* Are you spawning a bunch of hats but suddenly can't anymore? Congratulations! You just hit the object limit.
 
-Spawning hats also causes the logs to be spammed with text, which people can screenshot and report you with, so be careful.
+* Spawning hats also causes the logs to be spammed with text, which people can screenshot and report you with, so be careful.
 
 ![image](https://github.com/user-attachments/assets/ca1fb34a-d843-4c42-ac2d-37dd9946bec4)
 
@@ -131,3 +131,15 @@ I am a keyboard and mouse player so I set my punch button to left click, and I m
 And holding left click while doing the [000008AE : Crazy Box Bounce] Action lets me bounce again, but only if i'm doing the first or second bounce.
 
 ![image](https://github.com/user-attachments/assets/a4ed6845-fc41-4377-bf59-d62e80c89ffe)
+
+## Action Phase
+This is useful for doing only certain parts of an action (like spawning hats)
+
+## Action Timer
+Similar to Action Phase, except that when the timer reaches a certain value, it usually triggers a function.
+
+Like if it reaches 10 while your character is idle, they will start to take a nap.
+
+[Watch this video for more info](https://youtu.be/7OtW-LLZ2OA?si=_JsHX8tXUDLcRiY9&t=19) 
+
+(Head Turning Phase = Action Phase, Completed Head Turning Cycles = Action Timer)

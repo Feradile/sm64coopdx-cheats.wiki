@@ -18,5 +18,4 @@ Then click the checkbox...
 
 Now, instead of your hotkey increasing (or decreasing) everytime the button is held, it will only do it when the button is pressed!
 
-### Next Page
-# [The Main Cheats](https://github.com/Feradile/sm64coopdx-cheats/wiki/1.-The-Main-Cheats)
+# [Next Page - The Main Cheats](https://github.com/Feradile/sm64coopdx-cheats/wiki/1.-The-Main-Cheats)

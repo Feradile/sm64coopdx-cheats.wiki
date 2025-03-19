@@ -1,3 +1,7 @@
+Some actions are replaced, mainly ones that slow you down.
+
+Besides that, here's what you can do with the moveset script:
+
 ## Ground Pound Jump
 
 Press Jump when landing from a Ground Pound to do a Ground Pound Jump

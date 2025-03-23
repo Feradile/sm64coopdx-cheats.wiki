@@ -20,6 +20,8 @@ Now, instead of your hotkey increasing (or decreasing) everytime the button is h
 
 Turn on "Use Thread For Freeze" for faster freezing, making the Freeze interval 0 ms is the fastest, but makes the moveset script work less consistently, and it gets worse the more values you freeze, as it uses up more of cheat engine's resources.
 
+You can also add "sm64coopdx" to auto-attach and cheat engine will automatically select sm64coopdx and attach to it. Turning on "Even autoattach when another process has already been selected" is self-explanatory, it makes cheat engine always attach whenever sm64coopdx is open, but if you try to open another sm64coopdx window then cheat engine will attach to the new one, so if you want to use the first window then you need to turn this option off.
+
 ![image](https://github.com/user-attachments/assets/4ee5edb4-7d1b-4582-82d0-374a9af475f2)
 
 

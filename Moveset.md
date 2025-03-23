@@ -8,6 +8,12 @@ Press Jump when landing from a Ground Pound to do a Ground Pound Jump
 
 ![Untitled video - Made with Clipchamp (8)](https://github.com/user-attachments/assets/9bb8b30a-c975-44eb-9fcb-f195de91a83b)
 
+## Lift
+
+Jump while holding Bowser or a Heavy Object to grab it like it's a normal object
+
+![Untitled video - Made with Clipchamp (20)](https://github.com/user-attachments/assets/47e81778-ecda-4028-837d-7c4ca952953b)
+
 ## Super Bounce
 
 Hold Jump while doing the Special Triple Jump to keep bouncing
@@ -19,7 +25,6 @@ Hold Jump while doing the Special Triple Jump to keep bouncing
 Punch during a Ground Pound Start-Up
 
 ![Untitled video - Made with Clipchamp (18)](https://github.com/user-attachments/assets/31e298b8-773d-460e-9dea-99f7e15a5d69)
-
 
 ## Infinite Slide Kick
 
